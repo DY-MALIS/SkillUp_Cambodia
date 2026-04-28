@@ -1,0 +1,646 @@
+<!doctype html>
+<html lang="km">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="SkillUp Cambodia is a Khmer-friendly AI learning app for career growth, productivity, and future-ready skills."
+    />
+    <title>SkillUp Cambodia</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Battambang:wght@400;700&family=Inter:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="phone-shell" aria-label="SkillUp Cambodia mobile app">
+      <section class="screen active" id="splash" data-screen="splash">
+        <div class="hero-pattern"></div>
+        <div class="splash-content">
+          <div class="brand-mark">SU</div>
+          <p class="eyebrow">SkillUp Cambodia</p>
+          <h1>រៀនជំនាញថ្មី រាល់ថ្ងៃ</h1>
+          <p class="lead">
+            AI ជួយអ្នករៀនឆាប់ ធ្វើការលឿន និងរៀបចំខ្លួនសម្រាប់អនាគតការងារ។
+          </p>
+          <button class="primary-button" data-go="login">ចាប់ផ្តើម</button>
+        </div>
+      </section>
+
+      <section class="screen auth-screen" id="login" data-screen="login">
+        <header class="page-header">
+          <div>
+            <p class="eyebrow">សូមស្វាគមន៍</p>
+            <h2>បង្កើតគណនីរបស់អ្នក</h2>
+          </div>
+        </header>
+        <div class="auth-card">
+          <label>
+            ឈ្មោះ
+            <input type="text" value="Sokha" />
+          </label>
+          <label>
+            លេខទូរស័ព្ទ
+            <input type="tel" value="012 345 678" />
+          </label>
+          <label>
+            ភាសា
+            <select>
+              <option>ខ្មែរ + English</option>
+              <option>English</option>
+            </select>
+          </label>
+          <button class="primary-button" data-go="skill-test">បន្តទៅតេស្តជំនាញ</button>
+          <button class="ghost-button" data-go="home">ចូលមើល Demo</button>
+        </div>
+      </section>
+
+      <section class="screen" id="skill-test" data-screen="skill-test">
+        <header class="page-header">
+          <button class="icon-button" aria-label="Back" data-go="login">‹</button>
+          <div>
+            <p class="eyebrow">AI Skill Assessment</p>
+            <h2>តេស្តខ្លី ៣ នាទី</h2>
+          </div>
+        </header>
+        <div class="progress-line"><span id="assessment-progress" style="width: 17%"></span></div>
+        <div class="question-card">
+          <p class="step-label" id="assessment-step">សំណួរ 1 / 6</p>
+          <h3 id="assessment-question">អាយុរបស់អ្នកប្រហែលប៉ុន្មាន?</h3>
+          <div class="choice-list" id="assessment-choices">
+            <button class="choice active" type="button">ក្រោម 18 ឆ្នាំ</button>
+            <button class="choice" type="button">18 - 24 ឆ្នាំ</button>
+            <button class="choice" type="button">25 - 34 ឆ្នាំ</button>
+            <button class="choice" type="button">35 ឆ្នាំឡើងទៅ</button>
+          </div>
+        </div>
+        <div class="ai-result-card">
+          <p class="eyebrow">AI Recommendation</p>
+          <h3 id="assessment-result-title">ផ្លូវរៀនសម្រាប់អ្នក</h3>
+          <ul id="assessment-result-list">
+            <li>Excel basics និង report work</li>
+            <li>Communication for office</li>
+            <li>AI tools សម្រាប់ធ្វើការលឿន</li>
+          </ul>
+          <button class="primary-button" id="assessment-next" type="button">បន្ត</button>
+        </div>
+      </section>
+
+      <section class="screen app-screen" id="home" data-screen="home">
+        <header class="home-header">
+          <div>
+            <p class="eyebrow">ថ្ងៃចន្ទ · 27 Apr</p>
+            <h2>សួស្តី Sokha</h2>
+          </div>
+          <button class="avatar-button" data-go="profile" aria-label="Profile">ស</button>
+        </header>
+        <article class="growth-card">
+          <div>
+            <p class="eyebrow">Weekly Growth Score</p>
+            <h3 id="home-growth-score">78%</h3>
+            <p>បន្តរៀន 5 នាទីថ្ងៃនេះ ដើម្បីរក្សា streak។</p>
+          </div>
+          <div class="score-ring" id="home-score-ring" aria-label="78 percent progress">78</div>
+        </article>
+        <section class="quick-grid" aria-label="Quick actions">
+          <button data-go="lessons">
+            <span>📘</span>
+            Lessons
+          </button>
+          <button data-go="coach">
+            <span>🤖</span>
+            AI Coach
+          </button>
+          <button data-go="progress">
+            <span>📈</span>
+            Progress
+          </button>
+          <button data-go="skill-test">
+            <span>🎯</span>
+            Skill Test
+          </button>
+        </section>
+        <section class="panel">
+          <div class="section-title">
+            <h3>Productivity Booster</h3>
+            <button class="text-button">Today</button>
+          </div>
+          <div class="task-list">
+            <label><input type="checkbox" checked /> រៀន English 5 minutes</label>
+            <label><input type="checkbox" /> បញ្ចប់ Excel task</label>
+            <label><input type="checkbox" /> Focus timer 25 minutes</label>
+          </div>
+          <div class="timer-box">
+            <span>Focus</span>
+            <strong id="focus-time">24:30</strong>
+            <button class="mini-button" id="focus-toggle">Start</button>
+          </div>
+        </section>
+        <section class="roadmap-strip">
+          <p class="eyebrow">Career Roadmap</p>
+          <div class="roadmap">
+            <span>Cashier</span>
+            <b></b>
+            <span>Admin</span>
+            <b></b>
+            <span>Supervisor</span>
+          </div>
+        </section>
+        <nav class="tabbar" aria-label="Main navigation">
+          <button class="active" data-go="home">Home</button>
+          <button data-go="lessons">Learn</button>
+          <button data-go="coach">Coach</button>
+          <button data-go="progress">Stats</button>
+        </nav>
+      </section>
+
+      <section class="screen app-screen" id="lessons" data-screen="lessons">
+        <header class="page-header">
+          <button class="icon-button" aria-label="Back" data-go="home">‹</button>
+          <div>
+            <p class="eyebrow">5 minutes/day</p>
+            <h2>មេរៀនថ្ងៃនេះ</h2>
+          </div>
+        </header>
+        <div class="lesson-feature" data-lesson="English for greeting customers">
+          <p class="tag">Free</p>
+          <h3>English for greeting customers</h3>
+          <p>រៀនប្រយោគងាយៗ សម្រាប់និយាយជាមួយភ្ញៀវដោយមានទំនុកចិត្ត។</p>
+          <button class="primary-button">Start lesson</button>
+        </div>
+        <div class="lesson-categories" aria-label="Lesson categories">
+          <button class="active">All</button>
+          <button>English</button>
+          <button>Excel</button>
+          <button>AI</button>
+          <button>Business</button>
+          <button>Career</button>
+          <button>Money</button>
+          <button>Productivity</button>
+          <button>Communication</button>
+        </div>
+        <div class="lesson-list">
+          <article>
+            <span>🧮</span>
+            <div>
+              <h3>Excel: SUM & Filter</h3>
+              <p>4 min · Beginner</p>
+            </div>
+          </article>
+          <article>
+            <span>🗣️</span>
+            <div>
+              <h3>Communication at work</h3>
+              <p>5 min · Khmer guide</p>
+            </div>
+          </article>
+          <article class="locked">
+            <span>⚡</span>
+            <div>
+              <h3>AI tools for faster reports</h3>
+              <p>Premium · Advanced</p>
+            </div>
+          </article>
+          <article>
+            <span>💰</span>
+            <div>
+              <h3>Money habit: 50/30/20</h3>
+              <p>3 min · Practical</p>
+            </div>
+          </article>
+          <article>
+            <span>EN</span>
+            <div>
+              <h3>English: Introduce yourself</h3>
+              <p>25 min · 50+ sentences</p>
+            </div>
+          </article>
+          <article>
+            <span>EN</span>
+            <div>
+              <h3>English: Daily conversation at work</h3>
+              <p>25 min · 50+ sentences</p>
+            </div>
+          </article>
+          <article>
+            <span>EN</span>
+            <div>
+              <h3>English: Asking for help politely</h3>
+              <p>25 min · 50+ sentences</p>
+            </div>
+          </article>
+          <article>
+            <span>EN</span>
+            <div>
+              <h3>English: Phone call basics</h3>
+              <p>25 min · 50+ sentences</p>
+            </div>
+          </article>
+          <article>
+            <span>EN</span>
+            <div>
+              <h3>English: Customer complaint response</h3>
+              <p>25 min · 50+ sentences</p>
+            </div>
+          </article>
+          <article>
+            <span>EN</span>
+            <div>
+              <h3>English: Interview strengths and weaknesses</h3>
+              <p>25 min · 50+ sentences</p>
+            </div>
+          </article>
+          <article>
+            <span>EN</span>
+            <div>
+              <h3>English: Writing a simple work email</h3>
+              <p>25 min · 50+ sentences</p>
+            </div>
+          </article>
+          <article>
+            <span>EN</span>
+            <div>
+              <h3>English: Money and price conversation</h3>
+              <p>25 min · 50+ sentences</p>
+            </div>
+          </article>
+          <article>
+            <span>EN</span>
+            <div>
+              <h3>English: Pronunciation confidence</h3>
+              <p>25 min · 50+ sentences</p>
+            </div>
+          </article>
+          <article>
+            <span>CV</span>
+            <div>
+              <h3>សរសេរ CV ឲ្យមើលទៅ Professional</h3>
+              <p>6 min · Career upgrade</p>
+            </div>
+          </article>
+          <article>
+            <span>AI</span>
+            <div>
+              <h3>ប្រើ AI សរសេរ email ឲ្យលឿន</h3>
+              <p>5 min · Work faster</p>
+            </div>
+          </article>
+          <article>
+            <span>MK</span>
+            <div>
+              <h3>Marketing: បង្កើត Post លក់ផលិតផល</h3>
+              <p>5 min · Small business</p>
+            </div>
+          </article>
+          <article>
+            <span>CM</span>
+            <div>
+              <h3>Customer service basics</h3>
+              <p>4 min · Communication</p>
+            </div>
+          </article>
+          <article>
+            <span>TM</span>
+            <div>
+              <h3>Time management: 3 កិច្ចការសំខាន់</h3>
+              <p>3 min · Productivity</p>
+            </div>
+          </article>
+          <article>
+            <span>PC</span>
+            <div>
+              <h3>Computer basics: File & Folder</h3>
+              <p>4 min · Beginner</p>
+            </div>
+          </article>
+          <article class="locked">
+            <span>BS</span>
+            <div>
+              <h3>Business mindset for beginners</h3>
+              <p>Premium · Future skill</p>
+            </div>
+          </article>
+          <article>
+            <span>💬</span>
+            <div>
+              <h3>និយាយជាមួយមេ ដើម្បីសុំ Feedback</h3>
+              <p>5 min · Promotion skill</p>
+            </div>
+          </article>
+          <article>
+            <span>📊</span>
+            <div>
+              <h3>Excel: Monthly expense table</h3>
+              <p>7 min · Money management</p>
+            </div>
+          </article>
+          <article class="locked">
+            <span>🚀</span>
+            <div>
+              <h3>AI career roadmap: Cashier to Supervisor</h3>
+              <p>Premium · Personal roadmap</p>
+            </div>
+          </article>
+          <article>
+            <span>✅</span>
+            <div>
+              <h3>Habit tracker សម្រាប់រៀនរាល់ថ្ងៃ</h3>
+              <p>3 min · Self improvement</p>
+            </div>
+          </article>
+          <article>
+            <span>PR</span>
+            <div>
+              <h3>Promotion plan: ធ្វើម៉េចឲ្យមេមើលឃើញសមត្ថភាព</h3>
+              <p>6 min · Career</p>
+            </div>
+          </article>
+          <article>
+            <span>IN</span>
+            <div>
+              <h3>Interview answer: Tell me about yourself</h3>
+              <p>5 min · Career</p>
+            </div>
+          </article>
+          <article>
+            <span>📧</span>
+            <div>
+              <h3>Professional email: សុំឯកសារ និង follow up</h3>
+              <p>5 min · Communication</p>
+            </div>
+          </article>
+          <article>
+            <span>🧠</span>
+            <div>
+              <h3>Critical thinking: មុនជឿព័ត៌មាន</h3>
+              <p>4 min · Modern mindset</p>
+            </div>
+          </article>
+          <article>
+            <span>📱</span>
+            <div>
+              <h3>Digital safety: ការពារ password និង scam</h3>
+              <p>5 min · Essential skill</p>
+            </div>
+          </article>
+          <article>
+            <span>AI</span>
+            <div>
+              <h3>AI prompt basics: សួរ AI ឲ្យបានចម្លើយល្អ</h3>
+              <p>6 min · AI</p>
+            </div>
+          </article>
+          <article>
+            <span>EX</span>
+            <div>
+              <h3>Excel: Budget tracker for family</h3>
+              <p>7 min · Money</p>
+            </div>
+          </article>
+          <article>
+            <span>💵</span>
+            <div>
+              <h3>Emergency fund: សន្សំប្រាក់បន្ទាន់</h3>
+              <p>4 min · Money</p>
+            </div>
+          </article>
+          <article>
+            <span>🎯</span>
+            <div>
+              <h3>Goal setting: ផែនការ 90 ថ្ងៃ</h3>
+              <p>5 min · Productivity</p>
+            </div>
+          </article>
+          <article>
+            <span>🗓</span>
+            <div>
+              <h3>Weekly planning for busy workers</h3>
+              <p>5 min · Productivity</p>
+            </div>
+          </article>
+          <article>
+            <span>🤝</span>
+            <div>
+              <h3>Teamwork: ធ្វើការជាក្រុមឲ្យរលូន</h3>
+              <p>4 min · Communication</p>
+            </div>
+          </article>
+          <article>
+            <span>🛒</span>
+            <div>
+              <h3>Sales script: និយាយលក់ដោយមិនបង្ខំ</h3>
+              <p>5 min · Business</p>
+            </div>
+          </article>
+          <article>
+            <span>📦</span>
+            <div>
+              <h3>Small business: គ្រប់គ្រង stock សាមញ្ញ</h3>
+              <p>6 min · Business</p>
+            </div>
+          </article>
+          <article>
+            <span>📣</span>
+            <div>
+              <h3>Facebook page basics for sellers</h3>
+              <p>5 min · Business</p>
+            </div>
+          </article>
+          <article>
+            <span>🧾</span>
+            <div>
+              <h3>Invoice basics: បង្កើតវិក្កយបត្រស្អាត</h3>
+              <p>5 min · Computer</p>
+            </div>
+          </article>
+          <article>
+            <span>⌨</span>
+            <div>
+              <h3>Typing faster: Khmer and English keyboard</h3>
+              <p>4 min · Computer</p>
+            </div>
+          </article>
+          <article>
+            <span>📞</span>
+            <div>
+              <h3>Phone call etiquette for office work</h3>
+              <p>4 min · Communication</p>
+            </div>
+          </article>
+          <article>
+            <span>🧩</span>
+            <div>
+              <h3>Problem solving: 5 Why method</h3>
+              <p>5 min · Productivity</p>
+            </div>
+          </article>
+          <article class="locked">
+            <span>👑</span>
+            <div>
+              <h3>Leadership basics: ពីបុគ្គលិកទៅអ្នកដឹកនាំ</h3>
+              <p>Premium · Career</p>
+            </div>
+          </article>
+          <article class="locked">
+            <span>📈</span>
+            <div>
+              <h3>Data analysis for small business</h3>
+              <p>Premium · Excel</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="screen app-screen" id="lesson-detail" data-screen="lesson-detail">
+        <header class="page-header">
+          <button class="icon-button" aria-label="Back" data-go="lessons">‹</button>
+          <div>
+            <p class="eyebrow" id="lesson-detail-meta">5 min · Beginner</p>
+            <h2 id="lesson-detail-title">មេរៀន</h2>
+          </div>
+        </header>
+        <div class="lesson-study-card">
+          <p class="tag" id="lesson-detail-plan">Free</p>
+          <h3>គោលដៅមេរៀន</h3>
+          <p id="lesson-detail-goal">រៀនជំនាញខ្លីមួយដែលអាចប្រើបានភ្លាមៗ។</p>
+        </div>
+        <section class="panel lesson-content-panel">
+          <h3>មាតិកាសំខាន់</h3>
+          <ul id="lesson-detail-points"></ul>
+        </section>
+        <section class="panel lesson-content-panel">
+          <h3>អនុវត្ត ២ នាទី</h3>
+          <ol id="lesson-detail-practice"></ol>
+        </section>
+        <section class="panel lesson-content-panel" id="lesson-example-section">
+          <h3>Example / Dialogue</h3>
+          <div class="lesson-example" id="lesson-detail-example"></div>
+        </section>
+        <section class="panel lesson-content-panel" id="lesson-words-section">
+          <h3>Useful Words</h3>
+          <ul id="lesson-detail-words"></ul>
+        </section>
+        <section class="panel lesson-content-panel" id="lesson-homework-section">
+          <h3>Homework</h3>
+          <ol id="lesson-detail-homework"></ol>
+        </section>
+        <section class="quiz-card">
+          <p class="eyebrow">Quick Quiz</p>
+          <h3 id="lesson-detail-quiz">តើអ្នកបានរៀនអ្វី?</h3>
+          <button class="choice active">ខ្ញុំយល់ហើយ</button>
+          <button class="choice">ខ្ញុំចង់រៀនម្តងទៀត</button>
+          <button class="primary-button" id="complete-lesson">Complete lesson</button>
+        </section>
+      </section>
+
+      <section class="screen app-screen" id="coach" data-screen="coach">
+        <header class="page-header">
+          <button class="icon-button" aria-label="Back" data-go="home">‹</button>
+          <div>
+            <p class="eyebrow">AI Coach</p>
+            <h2>សួរគ្រូ AI</h2>
+          </div>
+        </header>
+        <div class="chat-window">
+          <div class="bubble ai">សួស្តី! តើថ្ងៃនេះអ្នកចង់ពង្រឹងជំនាញអ្វី?</div>
+          <div class="bubble user">How to get promotion?</div>
+          <div class="bubble ai">
+            ចាប់ផ្តើមពី 3 ចំណុច៖ ធ្វើការឲ្យទាន់ពេល, រៀន Excel report, និងសុំ feedback ពីមេរៀងរាល់សប្តាហ៍។
+          </div>
+        </div>
+        <div class="prompt-chips">
+          <button id="coach-library-toggle" type="button">act as my AI Coach</button>
+        </div>
+        <section class="coach-prompt-library hidden" id="coach-prompt-library" aria-label="AI Coach prompt library">
+          <div class="section-title">
+            <h3>AI Coach Prompts</h3>
+            <span>100 ideas</span>
+          </div>
+          <div class="coach-prompt-grid" id="coach-prompt-grid"></div>
+        </section>
+        <form class="chat-form">
+          <input aria-label="Ask AI coach" placeholder="សួរអ្វីក៏បាន..." />
+          <button type="button" aria-label="Send">➜</button>
+        </form>
+        <div class="premium-card">
+          <p class="tag">Premium</p>
+          <h3>Full AI coaching</h3>
+          <p>ផែនការផ្ទាល់ខ្លួន ការឆ្លើយសំណួរមិនកំណត់ និងវគ្គជំនាញខ្ពស់។</p>
+        </div>
+      </section>
+
+      <section class="screen app-screen" id="progress" data-screen="progress">
+        <header class="page-header">
+          <button class="icon-button" aria-label="Back" data-go="home">‹</button>
+          <div>
+            <p class="eyebrow">Progress Tracker</p>
+            <h2>ការរីកចម្រើន</h2>
+          </div>
+        </header>
+        <div class="stats-grid">
+          <article><strong id="stat-lessons">24</strong><span>Lessons</span></article>
+          <article><strong id="stat-streak">9</strong><span>Day streak</span></article>
+          <article><strong id="stat-english">B1</strong><span>English</span></article>
+          <article><strong id="stat-excel">62%</strong><span>Excel</span></article>
+        </div>
+        <section class="panel">
+          <div class="section-title">
+            <h3>Skill Level</h3>
+            <span>ខែមេសា</span>
+          </div>
+          <div class="skill-bars">
+            <label>Communication <span id="bar-communication" style="width: 82%"></span></label>
+            <label>AI Tools <span id="bar-ai" style="width: 58%"></span></label>
+            <label>Business Mindset <span id="bar-business" style="width: 70%"></span></label>
+          </div>
+        </section>
+        <section class="panel">
+          <h3>Weekly Growth</h3>
+          <div class="chart" aria-label="Weekly growth chart">
+            <span data-day="0" style="height: 42%"></span>
+            <span data-day="1" style="height: 66%"></span>
+            <span data-day="2" style="height: 52%"></span>
+            <span data-day="3" style="height: 78%"></span>
+            <span data-day="4" style="height: 72%"></span>
+            <span data-day="5" style="height: 88%"></span>
+            <span data-day="6" style="height: 78%"></span>
+          </div>
+        </section>
+      </section>
+
+      <section class="screen app-screen" id="profile" data-screen="profile">
+        <header class="page-header">
+          <button class="icon-button" aria-label="Back" data-go="home">‹</button>
+          <div>
+            <p class="eyebrow">Profile Settings</p>
+            <h2>គណនីរបស់ខ្ញុំ</h2>
+          </div>
+        </header>
+        <div class="profile-card">
+          <div class="large-avatar">ស</div>
+          <div>
+            <h3>Sokha Chan</h3>
+            <p>Office worker · Phnom Penh</p>
+          </div>
+        </div>
+        <div class="settings-list">
+          <label>ភាសា <select><option>ខ្មែរ + English</option></select></label>
+          <label>Daily reminder <input type="checkbox" checked /></label>
+          <label>Learning goal <select><option>Career upgrade</option></select></label>
+          <label>Plan <strong>Free</strong></label>
+        </div>
+        <div class="upgrade-band">
+          <p class="tag">Premium</p>
+          <h3>Unlock advanced courses</h3>
+          <p>$2.99/month for full AI coach, roadmap, and business lessons.</p>
+          <button class="primary-button">Upgrade</button>
+        </div>
+      </section>
+    </main>
+    <script src="app.js"></script>
+  </body>
+</html>
